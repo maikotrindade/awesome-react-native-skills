@@ -1,5 +1,7 @@
 # Features — Storage
 
+> For tokens, credentials and encrypted MMKV, `react-native-security/core-secure-storage.md` is the canonical reference.
+
 ## Decision Matrix
 
 | Library | Speed | API | Use case |

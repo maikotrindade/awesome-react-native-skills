@@ -2,6 +2,8 @@
 
 React Native maps `accessibility*` props to native a11y APIs: UIAccessibility (iOS) and AccessibilityNodeInfo (Android).
 
+> This file covers app-level practices. For the full prop and API reference, see `react-native-core/features-accessibility.md`.
+
 ---
 
 ## Core Props
