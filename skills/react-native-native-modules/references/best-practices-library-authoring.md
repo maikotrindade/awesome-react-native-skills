@@ -76,6 +76,16 @@ yarn typecheck && yarn lint && yarn test
 
 Edit `src/` and reload. Native changes need a rebuild of the example app; Codegen spec changes need `pod install` (iOS) and a clean Gradle build.
 
+## Swift Package Manager (RN 0.89+)
+
+New apps resolve iOS dependencies with SPM, so ship a `Package.swift` alongside the podspec. Generate one from the podspec:
+
+```bash
+npx react-native spm scaffold
+```
+
+Keep the podspec: existing apps stay on CocoaPods until they migrate. See [react-native-0-89](../../upgrading-react-native/references/react-native-0-89.md).
+
 ## Native conventions
 
 **Threading**

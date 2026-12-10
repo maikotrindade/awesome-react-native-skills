@@ -54,6 +54,11 @@ The right panel's **"Why did this render?"** is the actionable signal — it nam
 
 Only propose memoization/dependency changes when the profiler shows they matter — do not infer stale closures from a snippet alone.
 
+## Frames and Suspense (RN 0.89+)
+
+- DevTools **Performance** panel → Frames track shows frame durations; enable Screenshots to see what each changed frame rendered.
+- React DevTools 8 **Suspense** panel shows which promises block each boundary.
+
 ## Measuring FPS
 
 Two FPS streams matter: **UI (main) thread** and **JS thread**. Both must hit the target.

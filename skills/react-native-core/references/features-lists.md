@@ -320,6 +320,20 @@ renderSectionHeader={({ section: { title, data } }) => (
 )}
 ```
 
+## Safe Areas (RN 0.89+, iOS)
+
+`contentInsetAdjustmentBehavior="automatic"` now covers horizontal safe areas too, including the iPhone Duo side rail, so most lists don't need a nested `SafeAreaView`.
+
+```tsx
+<FlatList
+  data={data}
+  renderItem={renderItem}
+  contentInsetAdjustmentBehavior="automatic"
+/>
+```
+
+At an active safe-area edge, `contentContainerStyle` padding is treated as a minimum, not added on top. To detect a vertical bar, use `useVerticalBarEdgeIOS()`, which returns `'leading'`, `'trailing'` or `null`.
+
 ## Best Practices
 
 1. **Always provide keyExtractor** - Required for proper list updates

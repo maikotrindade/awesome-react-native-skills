@@ -26,6 +26,7 @@ Composite action template for building React Native iOS simulator apps in GitHub
 - macOS runner (`macos-latest` recommended).
 - Xcode scheme is known and buildable in CI.
 - JS dependencies installed before invoking the action.
+- SPM apps (default for new apps since RN 0.89): skip `pod install` and run `npx react-native spm update` before this action, since it calls `xcodebuild` directly.
 
 ## Template (`.github/actions/github-actions/ios-build/action.yml`)
 

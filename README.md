@@ -214,6 +214,7 @@ Full React Native upgrade workflow — rn-diff-purge diffs, dependencies, React,
 | [upgrade-helper-core](skills/upgrading-react-native/references/upgrade-helper-core.md) | Core Upgrade Helper workflow and reliability gates |
 | [upgrading-dependencies](skills/upgrading-react-native/references/upgrading-dependencies.md) | Dependency compatibility checks and migration planning |
 | [react](skills/upgrading-react-native/references/react.md) | React and React 19 upgrade alignment rules |
+| [react-native-0-89](skills/upgrading-react-native/references/react-native-0-89.md) | 0.89 breaking changes and Swift Package Manager |
 | [expo-sdk-upgrade](skills/upgrading-react-native/references/expo-sdk-upgrade.md) | Expo SDK-specific upgrade layer (conditional) |
 | [upgrade-verification](skills/upgrading-react-native/references/upgrade-verification.md) | Manual post-upgrade verification checklist |
 | [monorepo-singlerepo-targeting](skills/upgrading-react-native/references/monorepo-singlerepo-targeting.md) | Monorepo and single-repo command scoping |

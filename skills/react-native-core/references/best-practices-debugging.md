@@ -45,6 +45,12 @@ The built-in debugging experience, replacing Flipper. No additional installation
 | **Sources** | Step-through JS debugger with breakpoints |
 | **Network** | Inspect fetch/XHR requests and responses |
 
+**RN 0.89+:**
+
+- **Performance** panel has a Frames track and an optional Screenshots toggle that records changed frames.
+- **Network** panel also records WebSocket events.
+- React DevTools 8 adds a **Suspense** panel: every boundary, its reveal order and the promises it suspended on.
+
 ### Breakpoints
 
 ```ts
