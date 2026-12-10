@@ -16,8 +16,6 @@ metadata:
 > - Deep performance work (FPS, bundle, TTI, memory, native) → `react-native-performance`
 > - React Native Testing Library deep dive → `react-native-testing`
 
-React Native lets you build mobile apps using only JavaScript. It uses the same design as React, letting you compose a rich mobile UI from declarative components. With React Native, you build a real mobile app that's indistinguishable from an app built using Objective-C or Java.
-
 ## Core References
 
 | Topic | Description | Reference |
