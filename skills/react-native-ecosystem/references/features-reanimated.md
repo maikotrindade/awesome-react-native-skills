@@ -12,6 +12,8 @@ Reanimated 4 runs animations on the UI thread. It has two APIs that can be mixed
 
 > Reanimated 4.7 requires React Native **0.86–0.88**, the **New Architecture**, and `react-native-worklets` **0.13.x**. Projects still on the old architecture must stay on Reanimated 3.x. Prefer Reanimated over the built-in `Animated` API for anything non-trivial.
 
+> RN 0.89 turns on the Shared Animation Backend, so built-in `Animated` can drive [layout props natively](../../react-native-core/references/features-animations.md#usenativedriver-limitation). Check that your Reanimated version supports 0.89 before upgrading.
+
 ## Installation
 
 ```bash
