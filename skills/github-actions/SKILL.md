@@ -3,7 +3,7 @@ name: github-actions
 description: GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds with downloadable artifacts. Use when setting up CI build pipelines or downloading GitHub Actions artifacts via gh CLI and GitHub API.
 metadata:
   author: maikotrindade
-  version: "2026.5.0"
+  version: "2026.12.0"
 ---
 
 # GitHub Actions Build Artifacts

@@ -3,7 +3,7 @@ name: github
 description: GitHub workflow patterns with the gh CLI for React Native repositories — pull requests, stacked PRs merged as individual squash commits, rebasing, and review. Use when managing PRs or stacked PR merges in a React Native or Expo project.
 metadata:
   author: maikotrindade
-  version: "2026.5.0"
+  version: "2026.12.0"
 ---
 
 # GitHub Patterns

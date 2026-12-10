@@ -3,7 +3,7 @@ name: react-native-ecosystem
 description: React Native ecosystem — navigation, state, data fetching, Reanimated 4, worklets, Gesture Handler 3, FlashList v2, storage, TypeScript patterns, accessibility, and deep linking. Use when building production React Native apps with React Navigation, Zustand, TanStack Query, Reanimated, Gesture Handler, or FlashList.
 metadata:
   author: maikotrindade
-  version: "2026.10.0"
+  version: "2026.12.0"
 ---
 
 # React Native Ecosystem
