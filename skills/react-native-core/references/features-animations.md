@@ -1,21 +1,21 @@
 ---
 name: react-native-animations
-description: Built-in Animated API for creating animations. Use for simple opacity/transform animations. For complex or gesture-driven animations, prefer Reanimated v3 (see react-native-ecosystem skill).
+description: Built-in Animated API for creating animations. Use for simple opacity/transform animations. For complex or gesture-driven animations, prefer Reanimated 4 (see react-native-ecosystem skill).
 ---
 
 # Animations
 
-React Native ships the `Animated` API for declarative, performant animations. It is the right choice for simple, self-contained animations (fade-in, slide, scale on press). For complex, gesture-driven, scroll-driven, or layout animations, use **React Native Reanimated v3** (covered in the `react-native-ecosystem` skill).
+React Native ships the `Animated` API for declarative, performant animations. It is the right choice for simple, self-contained animations (fade-in, slide, scale on press). For complex, gesture-driven, scroll-driven, or layout animations, use **React Native Reanimated 4** (covered in the `react-native-ecosystem` skill).
 
 ## Built-in vs Reanimated
 
-| Criterion | Built-in `Animated` | Reanimated v3 |
+| Criterion | Built-in `Animated` | Reanimated 4 |
 |-----------|--------------------|--------------------|
-| Installation | Zero — built into RN | `npm install react-native-reanimated` |
+| Installation | Zero — built into RN | `npm install react-native-reanimated react-native-worklets` |
 | Thread | JS thread (with `useNativeDriver` opt-in) | Always on UI thread |
 | Gesture integration | Via `PanResponder` (verbose) | `GestureDetector` (clean) |
 | Scroll-driven | Limited | First-class |
-| Layout animations | No | Yes (`FadeIn`, `SlideInRight`, `Layout`) |
+| Layout animations | No | Yes (`FadeIn`, `SlideInRight`, `LinearTransition`) |
 | Worklets | No | Yes |
 
 ## Basic Animation
@@ -175,7 +175,7 @@ const color = progress.interpolate({
 
 **Supported**: `opacity`, `transform` (translateX/Y, scale, rotate, skew)
 
-**Not supported**: `backgroundColor`, `height`, `width`, `padding`, `margin`, `borderRadius` — use `useNativeDriver: false` for these, or Reanimated v3 which supports all style properties on the UI thread.
+**Not supported**: `backgroundColor`, `height`, `width`, `padding`, `margin`, `borderRadius` — use `useNativeDriver: false` for these, or Reanimated 4 which supports all style properties on the UI thread.
 
 ## PanResponder (gesture-based animation)
 
@@ -228,4 +228,4 @@ const expand = () => {
 
 Presets: `easeInEaseOut`, `linear`, `spring`.
 
-> **Note**: `LayoutAnimation` is incompatible with the New Architecture on Android. Use Reanimated v3 `Layout` transitions instead.
+> **Note**: `LayoutAnimation` is incompatible with the New Architecture on Android. Use Reanimated 4 layout transitions (`LinearTransition`) instead.
