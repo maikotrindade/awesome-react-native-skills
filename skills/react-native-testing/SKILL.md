@@ -1,16 +1,16 @@
 ---
 name: react-native-testing
-description: Deep React Native Testing Library (RNTL) reference — v13 (React 18 sync) and v14 (React 19 async), queries, userEvent, matchers, anti-patterns.
+description: Deep React Native Testing Library (RNTL) reference — v13 (React 18 sync) and v14 (React 19 async), queries, userEvent, matchers, anti-patterns. Use when writing or fixing Jest component and unit tests for React Native, or migrating RNTL v13 to v14.
 metadata:
   author: maikotrindade
-  version: "2026.5.0"
+  version: "2026.12.0"
 ---
 
 # React Native Testing Library
 
 > Deep API reference for `@testing-library/react-native` v13 and v14.
 >
-> **Scope:** unit + component tests with Jest + RNTL. For end-to-end UI flows on real devices/simulators, use **[Maestro](https://maestro.mobile.dev/)** — declarative YAML flows, no code, runs against the built app. RNTL and Maestro are complementary, not alternatives.
+> **Scope:** unit + component tests with Jest + RNTL. For end-to-end UI flows on real devices/simulators, use the **`react-native-e2e-testing`** skill ([Maestro](https://maestro.mobile.dev/) — declarative YAML flows against the built app). RNTL and Maestro are complementary, not alternatives.
 
 **IMPORTANT:** API signatures, sync/async behavior, and available functions differ between v13 and v14. Always check the project's `package.json` and load the matching version reference rather than relying on memorized patterns.
 

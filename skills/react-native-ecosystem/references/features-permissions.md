@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-features-permissions
+description: react-native-permissions — check, request, rationale
+---
+
 # Features — Permissions
 
 ## Libraries

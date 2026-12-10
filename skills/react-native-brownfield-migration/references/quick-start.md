@@ -1,7 +1,6 @@
 ---
-title: Brownfield Quick Start
-impact: CRITICAL
-tags: react-native, brownfield, setup, path-selection, expo, bare
+name: react-native-brownfield-migration-quick-start
+description: Shared preflight and path-selection gate (Expo vs bare)
 ---
 
 # Skill: Brownfield Quick Start

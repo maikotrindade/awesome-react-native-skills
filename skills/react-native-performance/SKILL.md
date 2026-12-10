@@ -1,9 +1,9 @@
 ---
 name: react-native-performance
-description: Deep React Native performance — FPS profiling, bundle size, TTI measurement, native threading, memory leaks, and profiling tools.
+description: Deep React Native performance — FPS and re-render profiling, bundle and app size, TTI and cold start, native threading, memory leaks, and profiling tools. Use when a React Native app is slow, janky, large, slow to start, or leaking memory, or before optimizing to set a baseline.
 metadata:
   author: maikotrindade
-  version: "2026.5.0"
+  version: "2026.12.0"
 ---
 
 # React Native Performance
@@ -36,7 +36,7 @@ metadata:
 ## Key Recommendations
 
 - **Always measure first** — never optimize without a baseline (Flashlight for FPS/TTI, source-map-explorer for bundle)
-- **Hermes mmap removed in RN 0.79+** — JS bundle is now resident memory; bundle size affects startup memory directly
+- **Hermes mmap is on by default in RN 0.79+** — Android stores the bundle uncompressed so Hermes can mmap it; on RN ≤ 0.78 add `noCompress += ["bundle"]` (see `core-bundle-size.md`)
 - **TurboModules** — prefer sync methods for fast operations; async only when work crosses threads
 - **React Compiler** is opt-in via Expo SDK 54+ (`experiments.reactCompiler: true`) — replaces most `useMemo`/`useCallback`
 - **Profile before refactoring** — 80% of perf wins come from removing waterfalls, expensive renders, and bundle bloat, not micro-optimizations

@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-features-worklets
+description: react-native-worklets — runtimes, scheduleOnUI/scheduleOnRN, background work
+---
+
 # Features — React Native Worklets
 
 `react-native-worklets` is the threading layer under Reanimated 4, split into its own package. It lets you run JavaScript functions ("worklets") on the UI thread or on background runtimes, and move data between them.

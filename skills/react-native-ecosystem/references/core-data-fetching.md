@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-core-data-fetching
+description: TanStack Query v5 + Axios — queries, mutations, offline
+---
+
 # Core Data Fetching — TanStack Query v5 + Axios
 
 TanStack Query (React Query) v5 is the standard for server state in React Native. Pair it with Axios for a robust data layer.

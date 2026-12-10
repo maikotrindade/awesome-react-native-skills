@@ -1,7 +1,6 @@
 ---
-title: Upgrade Verification
-impact: HIGH
-tags: verification, regression, android, ios, navigation
+name: upgrading-react-native-upgrade-verification
+description: Manual post-upgrade verification checklist
 ---
 
 # Skill: Upgrade Verification

@@ -1,9 +1,9 @@
 ---
 name: react-native-e2e-testing
-description: End-to-end testing for React Native and Expo with Maestro — YAML flows, testID selectors, subflows and scripting, permissions and deep links, E2E builds, CI on EAS Workflows and GitHub Actions, and flakiness control. Detox notes for gray-box needs.
+description: End-to-end testing for React Native and Expo with Maestro — YAML flows, testID selectors, subflows and scripting, permissions and deep links, E2E builds, CI on EAS Workflows and GitHub Actions, and flakiness control, with Detox notes for gray-box needs. Use when writing, running, or stabilizing E2E tests against a built app.
 metadata:
   author: maikotrindade
-  version: "2026.10.0"
+  version: "2026.12.0"
 ---
 
 # React Native E2E Testing

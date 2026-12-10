@@ -1,7 +1,6 @@
 ---
-title: Expo Brownfield Quick Start
-impact: CRITICAL
-tags: react-native, brownfield, expo, app.json, plugin, setup
+name: react-native-brownfield-migration-expo-quick-start
+description: Expo plugin setup and packaging readiness
 ---
 
 # Skill: Expo Brownfield Quick Start

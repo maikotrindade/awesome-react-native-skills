@@ -1,7 +1,6 @@
 ---
-title: iOS Simulator Composite Action (RN CLI)
-impact: HIGH
-tags: ios, simulator, github-actions, react-native, xcodebuild, artifact
+name: github-actions-gha-ios-composite-action
+description: Composite `action.yml` for iOS simulator `.app.tar.gz` builds
 ---
 
 # Skill: iOS Simulator Composite Action (RN CLI)

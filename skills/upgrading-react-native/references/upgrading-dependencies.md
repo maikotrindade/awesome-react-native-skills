@@ -1,7 +1,6 @@
 ---
-title: Upgrading Dependencies
-impact: HIGH
-tags: react-native, dependencies, compatibility, migration
+name: upgrading-react-native-upgrading-dependencies
+description: Dependency compatibility checks and migration planning
 ---
 
 # Skill: Upgrading Dependencies

@@ -1,9 +1,9 @@
 ---
 name: react-native-native-modules
-description: Writing native code for React Native's New Architecture — choosing between Turbo Modules, Fabric components, Expo Modules and Nitro, Codegen specs, Kotlin and Objective-C++/Swift implementations, events, threading, and scaffolding/publishing libraries with create-react-native-library.
+description: Writing native code for React Native's New Architecture — choosing between Turbo Modules, Fabric components, Expo Modules and Nitro, Codegen specs, Kotlin and Objective-C++/Swift implementations, events, threading, and publishing libraries with create-react-native-library. Use when a React Native app needs a native API, a custom native view, or a migrated legacy bridge module.
 metadata:
   author: maikotrindade
-  version: "2026.10.0"
+  version: "2026.12.0"
 ---
 
 # React Native Native Modules

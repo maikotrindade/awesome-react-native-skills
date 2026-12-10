@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-core-typescript
+description: Strict config, component typing, navigation typing, zod
+---
+
 # Core TypeScript — React Native
 
 ## tsconfig.json

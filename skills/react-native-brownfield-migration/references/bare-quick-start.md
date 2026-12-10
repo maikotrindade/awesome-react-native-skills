@@ -1,7 +1,6 @@
 ---
-title: Bare React Native Quick Start
-impact: CRITICAL
-tags: react-native, brownfield, bare, setup, cocoapods, gradle
+name: react-native-brownfield-migration-bare-quick-start
+description: Bare React Native baseline setup
 ---
 
 # Skill: Bare React Native Quick Start

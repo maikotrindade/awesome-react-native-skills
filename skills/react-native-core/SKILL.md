@@ -3,7 +3,7 @@ name: react-native-core
 description: React Native core components, layout, styling, animations, lists, platform APIs, and best practices. Use when building iOS/Android UIs with native components.
 metadata:
   author: maikotrindade
-  version: "2026.5.0"
+  version: "2026.12.0"
 ---
 
 # React Native Core
@@ -15,8 +15,6 @@ metadata:
 > - Expo SDK and EAS tooling → `react-native-expo`
 > - Deep performance work (FPS, bundle, TTI, memory, native) → `react-native-performance`
 > - React Native Testing Library deep dive → `react-native-testing`
-
-React Native lets you build mobile apps using only JavaScript. It uses the same design as React, letting you compose a rich mobile UI from declarative components. With React Native, you build a real mobile app that's indistinguishable from an app built using Objective-C or Java.
 
 ## Core References
 
@@ -32,7 +30,7 @@ React Native lets you build mobile apps using only JavaScript. It uses the same 
 
 | Topic | Description | Reference |
 |-------|-------------|-----------|
-| Animated API | Built-in Animated API — timing, spring, composition (use Reanimated v3 for complex cases) | [features-animations](references/features-animations.md) |
+| Animated API | Built-in Animated API — timing, spring, composition (use Reanimated 4 for complex cases) | [features-animations](references/features-animations.md) |
 | Easing Functions | Easing functions for custom animation curves and natural motion | [features-easing](references/features-easing.md) |
 
 ### User Interactions
@@ -87,7 +85,7 @@ React Native lets you build mobile apps using only JavaScript. It uses the same 
 
 | Topic | Description | Reference |
 |-------|-------------|-----------|
-| New Architecture | Fabric, JSI, TurboModules — default since RN 0.76, what it means for your code | [features-new-architecture](references/features-new-architecture.md) |
+| New Architecture | Fabric, JSI, TurboModules — default since RN 0.76, the only architecture since 0.82 | [features-new-architecture](references/features-new-architecture.md) |
 
 ### Best Practices
 
@@ -100,9 +98,9 @@ React Native lets you build mobile apps using only JavaScript. It uses the same 
 - **Use `StyleSheet.create()`** for all styles instead of inline objects
 - **Use FlatList** instead of ScrollView for long lists
 - **Use Pressable** for new touch interactions (preferred over deprecated Touchable components)
-- **Animations**: the built-in `Animated` API suffices for simple cases; use Reanimated v3 for complex or gesture-driven animations
+- **Animations**: the built-in `Animated` API suffices for simple cases; use Reanimated 4 for complex or gesture-driven animations
 - **Permissions**: use `react-native-permissions` for cross-platform permission handling instead of the low-level `PermissionsAndroid`
 - **Handle platform differences** with `Platform.select()` and `Platform.OS`
 - **Test on real devices** — simulator behavior may differ from actual devices
 - **Use TypeScript** for better type safety and developer experience
-- **New Architecture is default** in RN 0.76+ — Fabric, JSI, and TurboModules are active; check library compatibility
+- **New Architecture is the only architecture** since RN 0.82 (default since 0.76) — Fabric, JSI, and TurboModules are always active; check library compatibility

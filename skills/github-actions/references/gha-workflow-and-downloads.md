@@ -1,7 +1,6 @@
 ---
-title: Workflow Wiring and Artifact Downloads
-impact: CRITICAL
-tags: github-actions, workflow, artifacts, gh-cli, rest-api, simulator, emulator
+name: github-actions-gha-workflow-and-downloads
+description: End-to-end workflow wiring plus `gh` and REST download commands
 ---
 
 # Skill: Workflow Wiring and Artifact Downloads

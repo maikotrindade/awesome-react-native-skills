@@ -7,6 +7,8 @@ description: Accessibility APIs for making apps accessible to assistive technolo
 
 React Native provides APIs to make apps accessible to assistive technologies like VoiceOver (iOS) and TalkBack (Android).
 
+> This file is the prop-by-prop API reference. For screen reader testing, focus management and app-level patterns, see `react-native-ecosystem/best-practices-accessibility.md`.
+
 ## Basic Accessibility Properties
 
 ### accessible

@@ -1,7 +1,6 @@
 ---
-title: Expo iOS Integration
-impact: HIGH
-tags: react-native, brownfield, expo, ios, xcframework, swiftui, appdelegate
+name: react-native-brownfield-migration-expo-ios-integration
+description: Expo iOS packaging and host startup integration
 ---
 
 # Skill: Expo iOS Integration

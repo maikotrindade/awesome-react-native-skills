@@ -1,3 +1,5 @@
+# Awesome React Native Skills
+
 A curated set of AI skills for building production React Native apps in 2026, distributed as a Claude Code marketplace plugin. Each section is a self-contained skill with a `SKILL.md` entry point and topical references under `references/`.
 
 ## Install
@@ -59,7 +61,7 @@ Native primitives and platform APIs that ship with React Native.
 | [features-platform-specific](skills/react-native-core/references/features-platform-specific.md) | ToastAndroid, DrawerLayoutAndroid, ActionSheetIOS |
 | [features-accessibility](skills/react-native-core/references/features-accessibility.md) | Screen reader support, labels, roles, states |
 | [features-transforms](skills/react-native-core/references/features-transforms.md) | 2D and 3D transforms — rotate, scale, translate, skew |
-| [features-new-architecture](skills/react-native-core/references/features-new-architecture.md) | Fabric, JSI, TurboModules — default since RN 0.76 |
+| [features-new-architecture](skills/react-native-core/references/features-new-architecture.md) | Fabric, JSI, TurboModules — default since RN 0.76, the only architecture since 0.82 |
 | [best-practices-debugging](skills/react-native-core/references/best-practices-debugging.md) | React Native DevTools, LogBox, Dev Menu |
 
 ### [react-native-ecosystem](skills/react-native-ecosystem/)
@@ -130,7 +132,7 @@ Deep performance work — measurement, profiling, optimization.
 
 ### [react-native-testing](skills/react-native-testing/)
 
-Deep React Native Testing Library reference (v13 sync, v14 async). For end-to-end flows, use [Maestro](https://maestro.mobile.dev/).
+Deep React Native Testing Library reference (v13 sync, v14 async). For end-to-end flows, see [react-native-e2e-testing](#react-native-e2e-testing).
 
 | Reference | Description |
 |-----------|-------------|
@@ -218,7 +220,7 @@ Full React Native upgrade workflow — rn-diff-purge diffs, dependencies, React,
 
 ### [github](skills/github/)
 
-GitHub workflow patterns using `gh` CLI — PRs, stacked PRs, squash merge, rebase.
+GitHub workflow patterns for React Native repos using `gh` CLI — PRs, stacked PRs, squash merge, rebase.
 
 | Reference | Description |
 |-----------|-------------|
@@ -240,4 +242,4 @@ Install via the marketplace commands above, or point Claude (or your agent harne
 
 ## License
 
-[GNU v3.0](LICENSE)
+[GNU GPL v3.0](LICENSE)

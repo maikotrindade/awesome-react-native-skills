@@ -1,7 +1,6 @@
 ---
-title: Bare Android AAR Generation
-impact: CRITICAL
-tags: react-native, brownfield, bare, android, aar
+name: react-native-brownfield-migration-bare-android-aar-generation
+description: Bare Android AAR generation and publish
 ---
 
 # Skill: Bare Android AAR Generation

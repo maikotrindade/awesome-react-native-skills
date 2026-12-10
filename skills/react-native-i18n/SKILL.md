@@ -1,9 +1,9 @@
 ---
 name: react-native-i18n
-description: Internationalization for React Native and Expo — device locale detection with expo-localization or react-native-localize, i18next/react-i18next setup, plurals and Intl formatting, RTL layouts, per-app language, and translation workflow.
+description: Internationalization for React Native and Expo — device locale detection with expo-localization or react-native-localize, i18next/react-i18next setup, plurals and Intl formatting, RTL layouts, per-app language, and translation workflow. Use when adding translations, formatting dates, numbers or currencies by locale, or supporting right-to-left languages.
 metadata:
   author: maikotrindade
-  version: "2026.10.0"
+  version: "2026.12.0"
 ---
 
 # React Native Internationalization

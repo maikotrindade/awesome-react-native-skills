@@ -1,7 +1,6 @@
 ---
-title: Bare iOS XCFramework Generation
-impact: CRITICAL
-tags: react-native, brownfield, bare, ios, xcframework, xcode
+name: react-native-brownfield-migration-bare-ios-xcframework-generation
+description: Bare iOS XCFramework generation
 ---
 
 # Skill: Bare iOS XCFramework Generation

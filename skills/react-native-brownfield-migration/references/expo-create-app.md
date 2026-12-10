@@ -1,7 +1,6 @@
 ---
-title: Expo Create App for Brownfield
-impact: CRITICAL
-tags: react-native, brownfield, expo, create-app, setup
+name: react-native-brownfield-migration-expo-create-app
+description: Scaffold a new Expo app before brownfield setup
 ---
 
 # Skill: Expo Create App for Brownfield

@@ -1,9 +1,9 @@
 ---
 name: react-native-expo
-description: Expo toolchain for React Native — Expo Router, EAS Build/Update/Deploy, native modules, SDK upgrading, and Expo UI/data patterns.
+description: Expo toolchain for React Native — Expo Router, EAS Build/Update/Submit/Deploy, Expo Modules and config plugins, SDK upgrading, and Expo UI/data patterns. Use when working in an Expo app — app.json/app.config, file-based routes, eas.json, OTA updates, prebuild, or bumping the Expo SDK.
 metadata:
   author: maikotrindade
-  version: "2026.10.0"
+  version: "2026.12.0"
 ---
 
 # React Native Expo

@@ -1,7 +1,6 @@
 ---
-title: React Upgrade Layer
-impact: HIGH
-tags: react, react-19, rntl, types
+name: upgrading-react-native-react
+description: React and React 19 upgrade alignment rules
 ---
 
 # Skill: React Upgrade Layer

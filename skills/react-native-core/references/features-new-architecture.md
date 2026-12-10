@@ -1,11 +1,11 @@
 ---
 name: react-native-new-architecture
-description: React Native New Architecture overview — Fabric renderer, JSI, TurboModules. Enabled by default since RN 0.76. What changed and what it means for your app code.
+description: React Native New Architecture overview — Fabric renderer, JSI, TurboModules. Default since RN 0.76 and the only architecture since RN 0.82. What changed and what it means for your app code.
 ---
 
 # New Architecture
 
-React Native's New Architecture replaces the old JSON bridge with three components: **JSI**, **Fabric**, and **TurboModules**. It is **enabled by default since RN 0.76** (released late 2024).
+React Native's New Architecture replaces the old JSON bridge with three components: **JSI**, **Fabric**, and **TurboModules**. It became the **default in RN 0.76** (late 2024), and since **RN 0.82** the legacy architecture can't be turned back on.
 
 ---
 
@@ -16,8 +16,8 @@ React Native's New Architecture replaces the old JSON bridge with three componen
 | Async JSON serialization bridge | JSI — direct C++ bindings, synchronous calls |
 | Shadow tree synced from JS thread | Fabric — layout on UI thread, synchronous |
 | All native modules loaded at startup | TurboModules — lazy, Codegen-verified |
-| React 18 concurrent features blocked | Full concurrent mode support |
-| `useNativeDriver: true` opt-in needed | All Reanimated v3 runs on UI thread by default |
+| Concurrent React features (React 18+) blocked | Full concurrent mode support |
+| `useNativeDriver: true` opt-in needed | Reanimated 4 animations run on the UI thread by default |
 
 ---
 
@@ -46,15 +46,17 @@ useLayoutEffect(() => {
   const node = ref.current;
 }, []);
 
-// measure() returns synchronously via Reanimated v3
-import { measure, useAnimatedRef } from 'react-native-reanimated';
+// measure() returns synchronously on the UI thread (Reanimated 4 + react-native-worklets)
+import Animated, { measure, useAnimatedRef } from 'react-native-reanimated';
+import { scheduleOnUI } from 'react-native-worklets';
 const aref = useAnimatedRef<Animated.View>();
-runOnUI(() => {
+scheduleOnUI(() => {
+  'worklet';
   const layout = measure(aref); // synchronous on UI thread
-})();
+});
 ```
 
-React 18 concurrent features now work as expected:
+Concurrent React features (React 19 on RN 0.78+) work as expected:
 
 ```tsx
 import { startTransition, useDeferredValue, Suspense } from 'react';
@@ -73,7 +75,7 @@ const deferred = useDeferredValue(query);
 TurboModules replace bridge-based native modules. They are:
 - **Lazy-loaded** — module code doesn't initialize until first call
 - **Codegen-verified** — TypeScript spec is used to generate native boilerplate
-- **Interoperable** — old modules still work via the interop layer
+- **Interoperable** — old bridge-style modules still load through the interop layer, but should be migrated to a spec
 
 Most app developers interact with TurboModules only through third-party libraries. You need to know about them if you write a custom native module.
 
@@ -102,17 +104,7 @@ import { TurboModuleRegistry } from 'react-native';
 console.log('New Arch active:', !!TurboModuleRegistry.get('DevSettings'));
 ```
 
-In build config:
-
-```properties
-# android/gradle.properties
-newArchEnabled=true
-```
-
-```ruby
-# ios/Podfile
-ENV['RCT_NEW_ARCH_ENABLED'] = '1'
-```
+On RN 0.82+ there is nothing to configure: `newArchEnabled` in `android/gradle.properties` and `RCT_NEW_ARCH_ENABLED` in the Podfile are ignored, and setting them to `false` no longer opts out. Projects still on 0.76–0.81 can opt out with `newArchEnabled=false`, but that path ends at 0.82.
 
 ---
 
@@ -120,21 +112,15 @@ ENV['RCT_NEW_ARCH_ENABLED'] = '1'
 
 Most popular libraries support the New Architecture. Check [reactnative.directory](https://reactnative.directory) and filter by "New Architecture".
 
-Libraries confirmed compatible:
-- React Navigation v6+
-- React Native Reanimated v3+
-- React Native Gesture Handler v2+
-- MMKV
-- React Native Firebase v18+
-- React Native Screens v3+
+Current major versions of the core ecosystem (React Navigation, Reanimated 4, Gesture Handler 3, FlashList v2, MMKV v4, React Native Firebase, React Native Screens) all target the New Architecture; Reanimated 4 and MMKV v4 require it.
 
-**Interop Layer**: Old-style bridge modules still function in RN 0.74+ via the compatibility layer — they don't need immediate migration.
+**Interop Layer**: Old-style bridge modules (`RCT_EXPORT_MODULE` / `ReactContextBaseJavaModule` without a Codegen spec) only run through the interop layer. Treat it as a migration aid, not a long-term home — see `react-native-native-modules/core-choosing.md`.
 
 ---
 
 ## LayoutAnimation on New Architecture (Android)
 
-`LayoutAnimation` is **not compatible** with New Architecture on Android. Use Reanimated v3 `Layout` transitions instead:
+`LayoutAnimation` is **not compatible** with New Architecture on Android. Use Reanimated 4 layout transitions instead:
 
 ```tsx
 // Old — breaks on Android with New Architecture
@@ -142,8 +128,8 @@ LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut);
 setExpanded(true);
 
 // New — works everywhere
-import Animated, { Layout } from 'react-native-reanimated';
-<Animated.View layout={Layout.springify()}>
+import Animated, { LinearTransition } from 'react-native-reanimated';
+<Animated.View layout={LinearTransition.springify()}>
 ```
 
 ---

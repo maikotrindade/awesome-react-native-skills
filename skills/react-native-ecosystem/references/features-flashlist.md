@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-features-flashlist
+description: FlashList v2 — recycling rules, masonry, chat lists, v1 migration
+---
+
 # Features — FlashList v2
 
 FlashList is a drop-in replacement for `FlatList` that **recycles** item views instead of creating and destroying them as you scroll. That gives steadier frame rates and less memory churn on long or complex lists. Version 2 was rewritten for the New Architecture and no longer needs size estimates.

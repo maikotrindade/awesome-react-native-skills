@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-features-reanimated
+description: Reanimated 4 — CSS animations, shared values, layout animations, v3 migration
+---
+
 # Features — React Native Reanimated 4
 
 Reanimated 4 runs animations on the UI thread. It has two APIs that can be mixed freely:

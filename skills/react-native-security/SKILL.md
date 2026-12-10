@@ -1,9 +1,9 @@
 ---
 name: react-native-security
-description: React Native app security — Keychain/Keystore storage, encrypted MMKV, certificate pinning, jailbreak/root and app integrity checks, OAuth with PKCE, secrets kept out of the JS bundle, and an OWASP MASVS checklist.
+description: React Native app security — Keychain/Keystore storage, encrypted MMKV, certificate pinning, jailbreak/root and app integrity checks, OAuth with PKCE, secrets kept out of the JS bundle, and an OWASP MASVS checklist. Use when storing tokens or credentials, adding auth, hardening network calls, or preparing a security review.
 metadata:
   author: maikotrindade
-  version: "2026.10.0"
+  version: "2026.12.0"
 ---
 
 # React Native Security

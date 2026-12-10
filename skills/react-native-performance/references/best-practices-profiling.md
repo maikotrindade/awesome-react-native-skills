@@ -119,7 +119,7 @@ npx source-map-explorer bundle.js bundle.map
 
 For app binary size (iOS/Android), use **Emerge Tools xray** to see which modules dominate the binary — surfaces oversized native dependencies, duplicated assets, and unstripped symbols.
 
-See `react-native-performance/references/best-practices-bundle.md` for reduction tactics.
+See `react-native-performance/references/core-bundle-size.md` for reduction tactics.
 
 ## Bottom Sheet Profiling
 

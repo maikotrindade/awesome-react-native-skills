@@ -1,7 +1,6 @@
 ---
-title: Monorepo vs Single-App Targeting
-impact: HIGH
-tags: monorepo, workspace, react-native, app-selection
+name: upgrading-react-native-monorepo-singlerepo-targeting
+description: Monorepo and single-repo command scoping
 ---
 
 # Skill: Monorepo vs Single-App Targeting

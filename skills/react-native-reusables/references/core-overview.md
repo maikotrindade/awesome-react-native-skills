@@ -22,4 +22,4 @@ React Native Reusables is not a component library—it is a system for building 
 
 - Add components with the CLI (`npx react-native-reusables add <name>`) or copy from the registry manually.
 - Import from your aliased paths (e.g. `@/components/ui/button`, `@/components/ui/text`).
-- Use the official docs for [installation](/docs/installation), [customization](/docs/customization), and [CLI](/docs/cli).
+- See [core-installation](core-installation.md), [core-customization](core-customization.md), and [features-registry-cli](features-registry-cli.md) for setup, theming, and CLI details.
