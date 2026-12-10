@@ -164,6 +164,19 @@ console.log(parsed.queryParams); // { color: 'red' }
 
 Track application state (active, background, inactive).
 
+**RN 0.89+:** use `useAppState()` when the UI depends on the state. It re-renders on change and returns `active`, `background`, `inactive` (iOS only) or `unknown`.
+
+```tsx
+import { Text, useAppState } from 'react-native';
+
+function AccountBalance({ balance }: { balance: string }) {
+  const appState = useAppState();
+  return <Text>{appState === 'active' ? balance : '••••'}</Text>;
+}
+```
+
+For side effects only (such as refreshing data), use `AppState.addEventListener`, which doesn't re-render:
+
 ```tsx
 import { useEffect, useRef } from 'react';
 import { AppState } from 'react-native';
@@ -201,6 +214,16 @@ const App = () => {
 - `active` - App is running in foreground
 - `background` - App is running in background
 - `inactive` - Transitioning between states (iOS only)
+
+## Web Globals (RN 0.89+)
+
+`structuredClone` and `DOMException` are global, no import needed.
+
+```ts
+const snapshot = structuredClone({ seen: new Set([1, 2]), at: new Date() });
+```
+
+`structuredClone` handles `Date`, `Map`, `Set`, `RegExp`, circular references, `ArrayBuffer` and typed arrays. The `transfer` option isn't supported.
 
 ## Clipboard
 

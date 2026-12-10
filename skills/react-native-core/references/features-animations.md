@@ -171,11 +171,26 @@ const color = progress.interpolate({
 
 ## useNativeDriver Limitation
 
-`useNativeDriver: true` only works with properties that can be run entirely on the native/UI thread:
+`useNativeDriver: true` only works with these properties:
 
 **Supported**: `opacity`, `transform` (translateX/Y, scale, rotate, skew)
 
-**Not supported**: `backgroundColor`, `height`, `width`, `padding`, `margin`, `borderRadius` — use `useNativeDriver: false` for these, or Reanimated 4 which supports all style properties on the UI thread.
+**RN 0.89+** (Shared Animation Backend on by default) adds layout props: dimensions, position, flex, margin, padding, border width and gap.
+
+```tsx
+import { useEffect } from 'react';
+import { Animated, useAnimatedValue } from 'react-native';
+
+function Expanding() {
+  const height = useAnimatedValue(100);
+  useEffect(() => {
+    Animated.timing(height, { toValue: 300, duration: 300, useNativeDriver: true }).start();
+  }, [height]);
+  return <Animated.View style={{ height }} />;
+}
+```
+
+**Before 0.89**, layout props need `useNativeDriver: false`. For colors and `borderRadius`, use `useNativeDriver: false` or Reanimated 4.
 
 ## PanResponder (gesture-based animation)
 
