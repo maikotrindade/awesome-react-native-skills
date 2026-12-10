@@ -1,7 +1,6 @@
 ---
-title: Upgrading React Native
-impact: HIGH
-tags: react-native, upgrade, routing
+name: upgrading-react-native
+description: "Router \u2014 choose the right upgrade path"
 ---
 
 # Skill: Upgrading React Native

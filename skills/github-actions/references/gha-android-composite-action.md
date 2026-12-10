@@ -1,7 +1,6 @@
 ---
-title: Android Emulator Composite Action (RN CLI)
-impact: HIGH
-tags: android, emulator, github-actions, react-native, gradle, artifact
+name: github-actions-gha-android-composite-action
+description: Composite `action.yml` for Android emulator `.apk` builds
 ---
 
 # Skill: Android Emulator Composite Action (RN CLI)

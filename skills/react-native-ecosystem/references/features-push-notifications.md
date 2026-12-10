@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-features-push-notifications
+description: FCM + APNs via Firebase, token registration
+---
+
 # Features — Push Notifications
 
 Push notifications require platform-specific setup: APNs (iOS) + FCM (Android).

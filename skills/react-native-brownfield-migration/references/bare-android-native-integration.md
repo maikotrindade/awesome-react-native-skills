@@ -1,7 +1,6 @@
 ---
-title: Bare Android Native Integration
-impact: HIGH
-tags: react-native, brownfield, bare, android, aar
+name: react-native-brownfield-migration-bare-android-native-integration
+description: Bare Android host integration
 ---
 
 # Skill: Bare Android Native Integration

@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-best-practices-accessibility
+description: a11y props, screen reader testing, focus management
+---
+
 # Best Practices — Accessibility
 
 React Native maps `accessibility*` props to native a11y APIs: UIAccessibility (iOS) and AccessibilityNodeInfo (Android).

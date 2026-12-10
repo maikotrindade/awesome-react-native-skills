@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-features-gesture-handler
+description: "Gesture Handler 3 \u2014 gesture hooks, composition, v2 migration"
+---
+
 # Features — React Native Gesture Handler 3
 
 Gesture Handler recognizes touches with each platform's native gesture system, so gestures stay responsive even when the JS thread is busy. Version 3 replaces the builder chain (`Gesture.Pan().onUpdate(...)`) with **hooks** that take a config object.

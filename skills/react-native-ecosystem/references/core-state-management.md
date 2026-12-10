@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-core-state-management
+description: "Zustand, Jotai, Redux Toolkit \u2014 devtools and persistence"
+---
+
 # Core State Management
 
 ## Decision Guide

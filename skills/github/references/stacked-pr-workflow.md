@@ -1,6 +1,6 @@
 ---
-title: Merge PR Chain
-tags: pull-request, stacked-pr, merge, squash, cherry-pick, github
+name: github-stacked-pr-workflow
+description: Merge stacked PRs into main as individual squash commits
 ---
 
 # Skill: Merge PR Chain

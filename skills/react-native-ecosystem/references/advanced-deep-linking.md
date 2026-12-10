@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-advanced-deep-linking
+description: Universal Links, App Links, React Navigation linking
+---
+
 # Advanced — Deep Linking
 
 Deep linking opens your app at a specific screen via a URL. Two mechanisms exist: **URL schemes** (custom protocol) and **Universal/App Links** (real HTTPS URLs).

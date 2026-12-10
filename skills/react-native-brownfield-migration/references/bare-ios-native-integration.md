@@ -1,7 +1,6 @@
 ---
-title: Bare iOS Native Integration
-impact: HIGH
-tags: react-native, brownfield, bare, ios, swiftui, appdelegate
+name: react-native-brownfield-migration-bare-ios-native-integration
+description: Bare iOS host integration
 ---
 
 # Skill: Bare iOS Native Integration

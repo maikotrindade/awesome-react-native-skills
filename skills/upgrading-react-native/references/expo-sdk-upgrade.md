@@ -1,7 +1,6 @@
 ---
-title: Expo SDK Upgrade Layer
-impact: HIGH
-tags: expo, sdk, react-native, dependencies
+name: upgrading-react-native-expo-sdk-upgrade
+description: Expo SDK-specific upgrade layer (conditional)
 ---
 
 # Skill: Expo SDK Upgrade Layer

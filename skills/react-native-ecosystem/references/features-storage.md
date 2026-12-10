@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-features-storage
+description: "MMKV, AsyncStorage, Expo SecureStore \u2014 choosing"
+---
+
 # Features — Storage
 
 > For tokens, credentials and encrypted MMKV, `react-native-security/core-secure-storage.md` is the canonical reference.

@@ -1,3 +1,8 @@
+---
+name: react-native-ecosystem-core-navigation
+description: "React Navigation v7 \u2014 NativeStack, tabs, drawer, typed routes"
+---
+
 # Core Navigation — React Navigation v7
 
 React Navigation v7 is the standard routing solution for React Native. Always prefer `createNativeStackNavigator` (uses native platform primitives) over the JS-based `createStackNavigator`.

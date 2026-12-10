@@ -1,7 +1,6 @@
 ---
-title: Upgrade Helper Core Workflow
-impact: HIGH
-tags: react-native, upgrade-helper, rn-diff-purge, ios, android
+name: upgrading-react-native-upgrade-helper-core
+description: Core Upgrade Helper workflow and reliability gates
 ---
 
 # Skill: Upgrade Helper Core Workflow

@@ -1,7 +1,6 @@
 ---
-title: Expo Android Integration
-impact: HIGH
-tags: react-native, brownfield, expo, android, aar, reactnativehostmanager
+name: react-native-brownfield-migration-expo-android-integration
+description: Expo Android packaging, publish, and host integration
 ---
 
 # Skill: Expo Android Integration
