@@ -240,6 +240,10 @@ GitHub Actions patterns for React Native iOS simulator and Android emulator clou
 
 Install via the marketplace commands above, or point Claude (or your agent harness) directly at this repo and load the skill whose section matches your task. The `SKILL.md` at the root of each section is the entry point; it cross-links to deeper references and to sibling skills.
 
+## Contributing
+
+Fixes, updates and new skills are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the file conventions, checks and commit rules.
+
 ## License
 
 [GNU GPL v3.0](LICENSE)
