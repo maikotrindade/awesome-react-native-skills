@@ -16,7 +16,7 @@ React Native's New Architecture replaces the old JSON bridge with three componen
 | Async JSON serialization bridge | JSI — direct C++ bindings, synchronous calls |
 | Shadow tree synced from JS thread | Fabric — layout on UI thread, synchronous |
 | All native modules loaded at startup | TurboModules — lazy, Codegen-verified |
-| React 18 concurrent features blocked | Full concurrent mode support |
+| Concurrent React features (React 18+) blocked | Full concurrent mode support |
 | `useNativeDriver: true` opt-in needed | Reanimated 4 animations run on the UI thread by default |
 
 ---
@@ -56,7 +56,7 @@ scheduleOnUI(() => {
 });
 ```
 
-React 18 concurrent features now work as expected:
+Concurrent React features (React 19 on RN 0.78+) work as expected:
 
 ```tsx
 import { startTransition, useDeferredValue, Suspense } from 'react';
