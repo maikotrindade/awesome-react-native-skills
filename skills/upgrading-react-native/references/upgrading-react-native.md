@@ -1,6 +1,6 @@
 ---
 name: upgrading-react-native
-description: "Router \u2014 choose the right upgrade path"
+description: Router — choose the right upgrade path
 ---
 
 # Skill: Upgrading React Native

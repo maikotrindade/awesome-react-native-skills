@@ -1,6 +1,6 @@
 ---
 name: react-native-ecosystem-features-storage
-description: "MMKV, AsyncStorage, Expo SecureStore \u2014 choosing"
+description: MMKV, AsyncStorage, Expo SecureStore — choosing
 ---
 
 # Features — Storage

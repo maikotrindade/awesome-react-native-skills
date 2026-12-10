@@ -1,6 +1,6 @@
 ---
 name: react-native-ecosystem-features-flashlist
-description: "FlashList v2 \u2014 recycling rules, masonry, chat lists, v1 migration"
+description: FlashList v2 — recycling rules, masonry, chat lists, v1 migration
 ---
 
 # Features — FlashList v2

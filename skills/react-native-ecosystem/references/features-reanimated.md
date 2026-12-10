@@ -1,6 +1,6 @@
 ---
 name: react-native-ecosystem-features-reanimated
-description: "Reanimated 4 \u2014 CSS animations, shared values, layout animations, v3 migration"
+description: Reanimated 4 — CSS animations, shared values, layout animations, v3 migration
 ---
 
 # Features — React Native Reanimated 4

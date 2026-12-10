@@ -1,6 +1,6 @@
 ---
 name: react-native-ecosystem-features-worklets
-description: "react-native-worklets \u2014 runtimes, scheduleOnUI/scheduleOnRN, background work"
+description: react-native-worklets — runtimes, scheduleOnUI/scheduleOnRN, background work
 ---
 
 # Features — React Native Worklets

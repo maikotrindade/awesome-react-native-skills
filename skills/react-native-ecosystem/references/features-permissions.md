@@ -1,6 +1,6 @@
 ---
 name: react-native-ecosystem-features-permissions
-description: "react-native-permissions \u2014 check, request, rationale"
+description: react-native-permissions — check, request, rationale
 ---
 
 # Features — Permissions

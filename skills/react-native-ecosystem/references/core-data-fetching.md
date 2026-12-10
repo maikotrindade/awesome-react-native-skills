@@ -1,6 +1,6 @@
 ---
 name: react-native-ecosystem-core-data-fetching
-description: "TanStack Query v5 + Axios \u2014 queries, mutations, offline"
+description: TanStack Query v5 + Axios — queries, mutations, offline
 ---
 
 # Core Data Fetching — TanStack Query v5 + Axios

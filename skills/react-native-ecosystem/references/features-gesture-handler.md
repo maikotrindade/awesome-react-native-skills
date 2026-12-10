@@ -1,6 +1,6 @@
 ---
 name: react-native-ecosystem-features-gesture-handler
-description: "Gesture Handler 3 \u2014 gesture hooks, composition, v2 migration"
+description: Gesture Handler 3 — gesture hooks, composition, v2 migration
 ---
 
 # Features — React Native Gesture Handler 3
