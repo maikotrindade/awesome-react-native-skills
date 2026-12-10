@@ -1,5 +1,5 @@
 ---
-name: upgrading-react-native
+name: upgrading-react-native-router
 description: Router — choose the right upgrade path
 ---
 
