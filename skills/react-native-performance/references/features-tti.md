@@ -26,7 +26,7 @@ TTI = time from app icon tap to displaying usable content. Only **cold starts** 
 5. React App Interactive   screenInteractive   ← TTI endpoint
 ```
 
-The JS bundle parse/eval is typically the largest cold-start contributor on Hermes. See `react-native-performance/references/best-practices-bundle.md` for bundle-size reduction.
+The JS bundle parse/eval is typically the largest cold-start contributor on Hermes. See `react-native-performance/references/core-bundle-size.md` for bundle-size reduction.
 
 ## Setup
 

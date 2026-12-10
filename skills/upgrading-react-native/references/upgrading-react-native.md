@@ -48,5 +48,5 @@ Router for React Native upgrade workflows. Start with core Upgrade Helper instru
 
 ## Related Skills
 
-- [native-platform-setup.md](../../react-native-best-practices/references/native-platform-setup.md) - Tooling and native dependency basics
-- [native-android-16kb-alignment.md](../../react-native-best-practices/references/native-android-16kb-alignment.md) - Third-party library alignment for Google Play
+- [features-native-performance.md](../../react-native-performance/references/features-native-performance.md) - Native platform setup and Android 16 KB page-size alignment for Google Play
+- [features-upgrading.md](../../react-native-expo/references/features-upgrading.md) - Expo SDK breaking changes by version

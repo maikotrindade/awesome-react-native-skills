@@ -140,5 +140,5 @@ For **Select** with react-hook-form:
 
 - Each form component has a corresponding RN Primitives package; CLI installs it automatically
 - Use `Text` from `@/components/ui/text` for labels and descriptions so `TextClassContext` applies styles correctly
-- Overlay parts (SelectContent, DialogContent) require a root `PortalHost` — see [features-overlays-portals](references/features-overlays-portals.md)
+- Overlay parts (SelectContent, DialogContent) require a root `PortalHost` — see [features-overlays-portals](features-overlays-portals.md)
 - Pair with `react-hook-form` + `Controller` for validation; apply error classes via `cn()` on the input
