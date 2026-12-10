@@ -47,7 +47,7 @@ useLayoutEffect(() => {
 }, []);
 
 // measure() returns synchronously on the UI thread (Reanimated 4 + react-native-worklets)
-import { measure, useAnimatedRef } from 'react-native-reanimated';
+import Animated, { measure, useAnimatedRef } from 'react-native-reanimated';
 import { scheduleOnUI } from 'react-native-worklets';
 const aref = useAnimatedRef<Animated.View>();
 scheduleOnUI(() => {
