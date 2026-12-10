@@ -56,6 +56,7 @@ Reference these guidelines when:
 | [upgrade-helper-core.md][upgrade-helper-core] | Core Upgrade Helper workflow and reliability gates |
 | [upgrading-dependencies.md][upgrading-dependencies] | Dependency compatibility checks and migration planning |
 | [react.md][react] | React and React 19 upgrade alignment rules |
+| [react-native-0-89.md][react-native-0-89] | 0.89 breaking changes and Swift Package Manager |
 | [expo-sdk-upgrade.md][expo-sdk-upgrade] | Expo SDK-specific upgrade layer (conditional) |
 | [upgrade-verification.md][upgrade-verification] | Manual post-upgrade verification checklist |
 | [monorepo-singlerepo-targeting.md][monorepo-singlerepo-targeting] | Monorepo and single-repo app targeting and command scoping |
@@ -65,6 +66,7 @@ Reference these guidelines when:
 | Problem | Start With |
 |---------|------------|
 | Need to upgrade React Native | [upgrade-helper-core.md][upgrade-helper-core] |
+| Upgrading to 0.89 or migrating iOS to Swift Package Manager | [react-native-0-89.md][react-native-0-89] |
 | Need dependency risk triage and migration options | [upgrading-dependencies.md][upgrading-dependencies] |
 | Need React/React 19 package alignment | [react.md][react] |
 | Need workflow routing first | [upgrading-react-native.md][upgrading-react-native] |
@@ -76,6 +78,7 @@ Reference these guidelines when:
 [upgrade-helper-core]: references/upgrade-helper-core.md
 [upgrading-dependencies]: references/upgrading-dependencies.md
 [react]: references/react.md
+[react-native-0-89]: references/react-native-0-89.md
 [expo-sdk-upgrade]: references/expo-sdk-upgrade.md
 [upgrade-verification]: references/upgrade-verification.md
 [monorepo-singlerepo-targeting]: references/monorepo-singlerepo-targeting.md

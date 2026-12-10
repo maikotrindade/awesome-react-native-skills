@@ -42,6 +42,7 @@ Router for React Native upgrade workflows. Start with core Upgrade Helper instru
 - Need canonical RN diff/merge workflow: [upgrade-helper-core.md](upgrade-helper-core.md)
 - Need to ensure dependencies are compatible: [upgrading-dependencies.md](upgrading-dependencies.md)
 - Need React and React 19 alignment: [react.md](react.md)
+- Target is 0.89, or moving iOS to Swift Package Manager: [react-native-0-89.md](react-native-0-89.md)
 - Project contains Expo SDK deps: [expo-sdk-upgrade.md](expo-sdk-upgrade.md)
 - Need manual post-upgrade validation: [upgrade-verification.md](upgrade-verification.md)
 
