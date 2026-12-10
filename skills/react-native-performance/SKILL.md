@@ -1,6 +1,6 @@
 ---
 name: react-native-performance
-description: Deep React Native performance — FPS profiling, bundle size, TTI measurement, native threading, memory leaks, and profiling tools.
+description: Deep React Native performance — FPS and re-render profiling, bundle and app size, TTI and cold start, native threading, memory leaks, and profiling tools. Use when a React Native app is slow, janky, large, slow to start, or leaking memory, or before optimizing to set a baseline.
 metadata:
   author: maikotrindade
   version: "2026.5.0"
