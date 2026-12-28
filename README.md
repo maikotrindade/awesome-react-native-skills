@@ -154,6 +154,18 @@ Client-side hardening — secure storage, secrets, network, auth, integrity, OWA
 | [features-device-integrity](skills/react-native-security/references/features-device-integrity.md) | Jailbreak/root signals, App Attest, Play Integrity, screen capture |
 | [best-practices-masvs](skills/react-native-security/references/best-practices-masvs.md) | OWASP MASVS v2 mapped to React Native, release checklist |
 
+### [react-native-offline-first](skills/react-native-offline-first/)
+
+Local-first data — SQLite, persisted caches, mutation queues and sync.
+
+| Reference | Description |
+|-----------|-------------|
+| [core-choosing](skills/react-native-offline-first/references/core-choosing.md) | Persisted cache vs SQLite with an outbox vs a sync engine |
+| [core-local-database](skills/react-native-offline-first/references/core-local-database.md) | expo-sqlite, Drizzle schema, migrations, live queries, SQLCipher |
+| [features-offline-cache](skills/react-native-offline-first/references/features-offline-cache.md) | NetInfo, persisted TanStack Query cache, resumable mutations |
+| [features-sync](skills/react-native-offline-first/references/features-sync.md) | Outbox, idempotent push, delta pull, conflicts, background sync |
+| [best-practices-offline](skills/react-native-offline-first/references/best-practices-offline.md) | Offline UX, sign-out, test scenarios, troubleshooting |
+
 ### [react-native-observability](skills/react-native-observability/)
 
 Production monitoring — crash reporting, symbolication, tracing, analytics and consent.
