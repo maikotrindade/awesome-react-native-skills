@@ -1,6 +1,6 @@
 {
   "name": "awesome-react-native-skills",
-  "description": "Curated Claude skills for building production React Native apps in 2026: core, ecosystem, Expo, performance, testing, E2E testing, security, i18n, native modules, brownfield migration, upgrading, GitHub workflows, and more.",
+  "description": "Curated Claude skills for building production React Native apps in 2026: core, ecosystem, Expo, performance, testing, E2E testing, security, observability, offline-first data, store release, monetization, i18n, native modules, brownfield migration, upgrading, GitHub workflows, and more.",
   "version": "2026.12.0",
   "author": {
     "name": "Maiko Trindade",

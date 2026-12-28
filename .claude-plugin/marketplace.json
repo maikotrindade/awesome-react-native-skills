@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "awesome-react-native-skills",
-      "description": "All-in-one bundle: React Native core, ecosystem, Expo, performance, testing, E2E testing, security, i18n, native modules, brownfield migration, upgrading, and GitHub workflow skills.",
+      "description": "All-in-one bundle: React Native core, ecosystem, Expo, performance, testing, E2E testing, security, observability, offline-first data, store release, monetization, i18n, native modules, brownfield migration, upgrading, and GitHub workflow skills.",
       "version": "2026.12.0",
       "source": {
         "source": "github",
