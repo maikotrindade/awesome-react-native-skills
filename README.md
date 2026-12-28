@@ -188,6 +188,18 @@ Shipping to the App Store and Google Play — signing, compliance, rollout and r
 | [features-tracks-rollout](skills/react-native-store-release/references/features-tracks-rollout.md) | TestFlight, Play tracks, staged rollout, halting, hotfix choices |
 | [best-practices-review](skills/react-native-store-release/references/best-practices-review.md) | Pre-submission checklist, common rejections, responding to review |
 
+### [react-native-monetization](skills/react-native-monetization/)
+
+In-app purchases, subscriptions and ads — StoreKit, Play Billing, RevenueCat, AdMob.
+
+| Reference | Description |
+|-----------|-------------|
+| [core-choosing](skills/react-native-monetization/references/core-choosing.md) | When store billing is required, expo-iap vs RevenueCat, product types |
+| [core-expo-iap](skills/react-native-monetization/references/core-expo-iap.md) | Products, purchase flow, finishing transactions, restore, plan changes |
+| [features-revenuecat](skills/react-native-monetization/references/features-revenuecat.md) | Entitlements, offerings, custom and hosted paywalls, identity |
+| [features-ads-consent](skills/react-native-monetization/references/features-ads-consent.md) | AdMob setup, UMP consent, ATT, test ads |
+| [best-practices-validation-testing](skills/react-native-monetization/references/best-practices-validation-testing.md) | Server verification, subscription states, sandbox testing, troubleshooting |
+
 ### [react-native-i18n](skills/react-native-i18n/)
 
 Internationalization — locale detection, i18next, plurals and `Intl` formatting, RTL, translation workflow.
