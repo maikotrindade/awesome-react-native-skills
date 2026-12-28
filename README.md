@@ -177,6 +177,17 @@ Production monitoring — crash reporting, symbolication, tracing, analytics and
 | [features-tracing-release-health](skills/react-native-observability/references/features-tracing-release-health.md) | Navigation tracing, sampling, crash-free sessions, rollout decisions |
 | [best-practices-analytics-privacy](skills/react-native-observability/references/best-practices-analytics-privacy.md) | Typed events, consent and ATT, scrubbing, replay masking |
 
+### [react-native-store-release](skills/react-native-store-release/)
+
+Shipping to the App Store and Google Play — signing, compliance, rollout and review.
+
+| Reference | Description |
+|-----------|-------------|
+| [core-versioning-signing](skills/react-native-store-release/references/core-versioning-signing.md) | Build numbers, runtime version, upload keys, certificates, EAS Submit, fastlane |
+| [core-compliance](skills/react-native-store-release/references/core-compliance.md) | SDK minimums, privacy manifest, privacy labels, Data safety, permissions |
+| [features-tracks-rollout](skills/react-native-store-release/references/features-tracks-rollout.md) | TestFlight, Play tracks, staged rollout, halting, hotfix choices |
+| [best-practices-review](skills/react-native-store-release/references/best-practices-review.md) | Pre-submission checklist, common rejections, responding to review |
+
 ### [react-native-i18n](skills/react-native-i18n/)
 
 Internationalization — locale detection, i18next, plurals and `Intl` formatting, RTL, translation workflow.
