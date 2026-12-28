@@ -154,6 +154,17 @@ Client-side hardening — secure storage, secrets, network, auth, integrity, OWA
 | [features-device-integrity](skills/react-native-security/references/features-device-integrity.md) | Jailbreak/root signals, App Attest, Play Integrity, screen capture |
 | [best-practices-masvs](skills/react-native-security/references/best-practices-masvs.md) | OWASP MASVS v2 mapped to React Native, release checklist |
 
+### [react-native-observability](skills/react-native-observability/)
+
+Production monitoring — crash reporting, symbolication, tracing, analytics and consent.
+
+| Reference | Description |
+|-----------|-------------|
+| [core-crash-reporting](skills/react-native-observability/references/core-crash-reporting.md) | Sentry vs Crashlytics, init, error boundaries, handled errors |
+| [core-symbolication](skills/react-native-observability/references/core-symbolication.md) | Source maps, dSYMs, R8 mappings, EAS Build and EAS Update uploads |
+| [features-tracing-release-health](skills/react-native-observability/references/features-tracing-release-health.md) | Navigation tracing, sampling, crash-free sessions, rollout decisions |
+| [best-practices-analytics-privacy](skills/react-native-observability/references/best-practices-analytics-privacy.md) | Typed events, consent and ATT, scrubbing, replay masking |
+
 ### [react-native-i18n](skills/react-native-i18n/)
 
 Internationalization — locale detection, i18next, plurals and `Intl` formatting, RTL, translation workflow.
