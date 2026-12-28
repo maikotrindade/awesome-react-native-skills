@@ -154,6 +154,52 @@ Client-side hardening — secure storage, secrets, network, auth, integrity, OWA
 | [features-device-integrity](skills/react-native-security/references/features-device-integrity.md) | Jailbreak/root signals, App Attest, Play Integrity, screen capture |
 | [best-practices-masvs](skills/react-native-security/references/best-practices-masvs.md) | OWASP MASVS v2 mapped to React Native, release checklist |
 
+### [react-native-offline-first](skills/react-native-offline-first/)
+
+Local-first data — SQLite, persisted caches, mutation queues and sync.
+
+| Reference | Description |
+|-----------|-------------|
+| [core-choosing](skills/react-native-offline-first/references/core-choosing.md) | Persisted cache vs SQLite with an outbox vs a sync engine |
+| [core-local-database](skills/react-native-offline-first/references/core-local-database.md) | expo-sqlite, Drizzle schema, migrations, live queries, SQLCipher |
+| [features-offline-cache](skills/react-native-offline-first/references/features-offline-cache.md) | NetInfo, persisted TanStack Query cache, resumable mutations |
+| [features-sync](skills/react-native-offline-first/references/features-sync.md) | Outbox, idempotent push, delta pull, conflicts, background sync |
+| [best-practices-offline](skills/react-native-offline-first/references/best-practices-offline.md) | Offline UX, sign-out, test scenarios, troubleshooting |
+
+### [react-native-observability](skills/react-native-observability/)
+
+Production monitoring — crash reporting, symbolication, tracing, analytics and consent.
+
+| Reference | Description |
+|-----------|-------------|
+| [core-crash-reporting](skills/react-native-observability/references/core-crash-reporting.md) | Sentry vs Crashlytics, init, error boundaries, handled errors |
+| [core-symbolication](skills/react-native-observability/references/core-symbolication.md) | Source maps, dSYMs, R8 mappings, EAS Build and EAS Update uploads |
+| [features-tracing-release-health](skills/react-native-observability/references/features-tracing-release-health.md) | Navigation tracing, sampling, crash-free sessions, rollout decisions |
+| [best-practices-analytics-privacy](skills/react-native-observability/references/best-practices-analytics-privacy.md) | Typed events, consent and ATT, scrubbing, replay masking |
+
+### [react-native-store-release](skills/react-native-store-release/)
+
+Shipping to the App Store and Google Play — signing, compliance, rollout and review.
+
+| Reference | Description |
+|-----------|-------------|
+| [core-versioning-signing](skills/react-native-store-release/references/core-versioning-signing.md) | Build numbers, runtime version, upload keys, certificates, EAS Submit, fastlane |
+| [core-compliance](skills/react-native-store-release/references/core-compliance.md) | SDK minimums, privacy manifest, privacy labels, Data safety, permissions |
+| [features-tracks-rollout](skills/react-native-store-release/references/features-tracks-rollout.md) | TestFlight, Play tracks, staged rollout, halting, hotfix choices |
+| [best-practices-review](skills/react-native-store-release/references/best-practices-review.md) | Pre-submission checklist, common rejections, responding to review |
+
+### [react-native-monetization](skills/react-native-monetization/)
+
+In-app purchases, subscriptions and ads — StoreKit, Play Billing, RevenueCat, AdMob.
+
+| Reference | Description |
+|-----------|-------------|
+| [core-choosing](skills/react-native-monetization/references/core-choosing.md) | When store billing is required, expo-iap vs RevenueCat, product types |
+| [core-expo-iap](skills/react-native-monetization/references/core-expo-iap.md) | Products, purchase flow, finishing transactions, restore, plan changes |
+| [features-revenuecat](skills/react-native-monetization/references/features-revenuecat.md) | Entitlements, offerings, custom and hosted paywalls, identity |
+| [features-ads-consent](skills/react-native-monetization/references/features-ads-consent.md) | AdMob setup, UMP consent, ATT, test ads |
+| [best-practices-validation-testing](skills/react-native-monetization/references/best-practices-validation-testing.md) | Server verification, subscription states, sandbox testing, troubleshooting |
+
 ### [react-native-i18n](skills/react-native-i18n/)
 
 Internationalization — locale detection, i18next, plurals and `Intl` formatting, RTL, translation workflow.
